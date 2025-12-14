@@ -1,0 +1,106 @@
+/* ---------- Global ---------- */
+body {
+  background: linear-gradient(135deg, #f4f7fb, #e9eef5);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding-top: 40px;
+  color: #2d3748;
+}
+
+/* ---------- Layout ---------- */
+.container {
+  max-width: 600px;
+}
+
+/* ---------- Card ---------- */
+.card {
+  border: none;
+  border-radius: 14px;
+  background: #b4dcef;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* ---------- Headings ---------- */
+h3 {
+  font-weight: 600;
+  color: #1a365d;
+}
+
+/* ---------- Labels ---------- */
+.form-label {
+  font-weight: 500;
+  color: #4a5568;
+}
+
+/* ---------- Inputs ---------- */
+.form-control {
+  border-radius: 10px;
+  border: 1px solid #d6dbe3;
+  padding: 10px 12px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-control:focus {
+  border-color: #4f8cff;
+  box-shadow: 0 0 0 3px rgba(79, 140, 255, 0.2);
+}
+
+/* ---------- Buttons (Primary – Save / Login / Register) ---------- */
+.btn-primary {
+  background: linear-gradient(135deg, #4f8cff, #3b6fe2);
+  border: none;
+  border-radius: 30px;
+  padding: 10px 26px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  box-shadow: 0 6px 14px rgba(79, 140, 255, 0.35);
+  transition: all 0.25s ease;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #3b6fe2, #2f5fd1);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(79, 140, 255, 0.45);
+}
+
+/* ---------- Secondary Buttons (Logout) ---------- */
+.btn-outline-secondary {
+  border-radius: 30px;
+  padding: 8px 22px;
+  border-color: #cbd5e0;
+  color: #4a5568;
+  transition: all 0.2s ease;
+}
+
+.btn-outline-secondary:hover {
+  background: #edf2f7;
+  color: #1a365d;
+  border-color: #a0aec0;
+}
+
+/* ---------- Links ---------- */
+a {
+  color: #4f8cff;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Small Screens ---------- */
+@media (max-width: 576px) {
+  body {
+    padding-top: 20px;
+  }
+
+  .card {
+    padding: 1.5rem !important;
+  }
+}
